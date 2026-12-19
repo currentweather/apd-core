@@ -1,0 +1,26 @@
+---
+title: Monthly Weather Reports for Big Cities
+homepage: https://doi.org/10.5281/zenodo.25420701
+category: Climate+Weather
+description: Each month in 473 big cities (1 million people or more in GeoNames) compared with the 1991-2020 average for that month. Per city - average high, low and temperature, the difference from normal, the month's highest and lowest temperature next to the 1991-2020 records, and the share of comfortable daylight hours. From hourly ERA5 data and the ERA5 monthly indices of the Copernicus Climate Atlas. One CSV per month, column descriptions and method in the README, direct download without login.
+version: "1.0"
+keywords: climate, weather, ERA5, temperature anomaly, cities, climate normals
+image:
+temporal: 2026-11
+spatial: worldwide
+access_level: public
+copyrights:
+accrual_periodicity: monthly
+specification:
+data_quality: false
+data_dictionary: https://github.com/currentweather/monthly-weather-reports#files
+language: en
+license: CC BY 4.0
+publisher: CurrentWeather
+organization:
+issued_time: 2026-12
+sources:
+  - name: ERA5 hourly data on single levels (Copernicus Climate Change Service)
+    access_url: https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries
+  - name: ERA5 monthly indices, Copernicus Interactive Climate Atlas (Copernicus Climate Change Service)
+    access_url: https://cds.climate.copernicus.eu/datasets/multi-origin-c3s-atlas
